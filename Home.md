@@ -75,6 +75,8 @@
 
 > 费曼算法： 1.将问题写下来 2. 好好思考 3.将答案写下来
 
+> 最笨的学习方法  就是把抄袭一遍也是最聪明的办法，遇到晦涩难懂的知识，大脑一下子接受不了，抄袭一遍之后，大脑慢慢接受
+
 
 ##  排序算法
 *  [冒泡排序](https://github.com/liangjian66/algo/blob/main/src/BubbleSort.java) ：BubbleSort
@@ -133,7 +135,9 @@
 *   [二叉树中的最大路径和](https://github.com/liangjian66/algo/blob/main/src/MaxPathSum.java)       //    [力扣](https://leetcode-cn.com/problems/binary-tree-maximum-path-sum/solution/er-cha-shu-zhong-de-zui-da-lu-jing-he-by-a73z/)     //    [牛客](https://blog.nowcoder.net/n/52e744808dfb44b0840c1cf2d18ffc5e)
 *   [二叉树的右视图](https://github.com/liangjian66/algo/blob/main/src/RightSideView.java)       //    [力扣](https://leetcode-cn.com/problems/binary-tree-right-side-view/solution/er-cha-shu-de-you-shi-tu-by-xiao-sheng-t-m58d/)   
 
+
 *   [从前序与中序遍历序列构造二叉树](https://github.com/liangjian66/algo/blob/main/src/BuildTree.java)       //    [力扣](https://leetcode-cn.com/problems/binary-tree-right-side-view/solution/er-cha-shu-de-you-shi-tu-by-xiao-sheng-t-m58d/)
+*   [366. 寻找二叉树的叶子节点](https://github.com/liangjian66/algo/blob/main/src/FindLeaves.java)       //    [力扣](https://leetcode-cn.com/problems/find-leaves-of-binary-tree/solution/xun-zhao-er-cha-shu-de-xie-zi-jie-dian-b-sf0d/)
 
 ##  哈希表
 *   [两数之和](https://github.com/liangjian66/algo/blob/main/src/TwoSum.java)    //    [力扣](https://leetcode-cn.com/problems/two-sum/description/)
@@ -170,7 +174,7 @@
 
 ## 链表
 *   [找出两个链表的交点](https://github.com/liangjian66/algo/blob/main/src/GetIntersectionNode.java)
-*   [反转链表](https://github.com/liangjian66/algo/blob/main/src/ReverseList.java)
+*   [反转链表](https://github.com/liangjian66/algo/blob/main/src/ReverseList.java)        [反转链表递归解法](https://leetcode-cn.com/problems/reverse-linked-list/solution/fan-zhuan-lian-biao-di-gui-jie-fa-by-xia-z6n9/)
 *   [合并两个有序链表](https://github.com/liangjian66/algo/blob/main/src/MergeTwoLists.java)
 *   [删除排序链表中的重复元素](https://github.com/liangjian66/algo/blob/main/src/DeleteDuplicates.java)
 *   [删除链表的倒数第 N 个结点](https://github.com/liangjian66/algo/blob/main/src/RemoveNthFromEnd.java)
@@ -591,7 +595,7 @@
 *   [739.每日温度.java](https://github.com/liangjian66/algo/blob/main/KongFu/739.每日温度.java)
 *   [496.下一个更大元素-i.java](https://github.com/liangjian66/algo/blob/main/KongFu/496.下一个更大元素-i.java)
 
-*   [25.k-个一组翻转链表.java](https://github.com/liangjian66/algo/blob/main/KongFu/25.k-个一组翻转链表.java)    // [力扣题解](https://leetcode-cn.com/problems/reverse-nodes-in-k-group/solution/kge-yi-zu-fan-zhuan-lian-biao-by-xiao-sh-m0i1/)
+*   [25.k-个一组翻转链表.java](https://github.com/liangjian66/algo/blob/main/KongFu/25.k-个一组翻转链表.java)    // [力扣题解](https://leetcode-cn.com/problems/reverse-nodes-in-k-group/solution/kge-yi-zu-fan-zhuan-lian-biao-by-xiao-sh-m0i1/)  // [力扣题解-递归解法](https://leetcode-cn.com/problems/reverse-nodes-in-k-group/solution/k-ge-yi-zu-fan-zhuan-lian-biao-by-xiao-s-djqd/)
 
 ### 第十八章一些通用解题模板
 > 
@@ -629,13 +633,13 @@
     [518.零钱兑换-ii.java](https://github.com/liangjian66/algo/blob/main/KongFu/518.零钱兑换-ii.java)   [力扣题解](https://leetcode-cn.com/problems/coin-change-2/solution/ling-qian-dui-huan-2-by-xiao-sheng-tong-tanmz/)
 
 > 二叉树算法的设计总路线：明确一个节点要做的事情，然后剩下的事抛给递归框架
-###二叉搜索树操作集锦 
+####二叉搜索树操作集锦 
    [98.验证二叉搜索树.java](https://github.com/liangjian66/algo/blob/main/KongFu/98.验证二叉搜索树.java)
    [700.二叉搜索树中的搜索.java](https://github.com/liangjian66/algo/blob/main/KongFu/700.二叉搜索树中的搜索.java)
    [701.二叉搜索树中的插入操作.java](https://github.com/liangjian66/algo/blob/main/KongFu/701.二叉搜索树中的插入操作.java)
    [450.删除二叉搜索树中的节点.java](https://github.com/liangjian66/algo/blob/main/KongFu/450.删除二叉搜索树中的节点.java)
 
-###  完全二叉树的节点数为什么那么难算
+####  完全二叉树的节点数为什么那么难算
 [297.二叉树的序列化与反序列化.java](https://github.com/liangjian66/algo/blob/main/KongFu/297.二叉树的序列化与反序列化.java)
 > 遇到任何递归型的问题 ，无非就是"灵魂三问""
 > 这个函数是干什么的
@@ -651,16 +655,220 @@
 [739.每日温度.java](https://github.com/liangjian66/algo/blob/main/KongFu/739.每日温度.java)
 
 #### 特殊数据结构 单调队列
+#### 秀操作之K个一组反转链表
+
+*   [25.k-个一组翻转链表.java](https://github.com/liangjian66/algo/blob/main/KongFu/25.k-个一组翻转链表.java)     // [力扣题解-递归解法](https://leetcode-cn.com/problems/reverse-nodes-in-k-group/solution/k-ge-yi-zu-fan-zhuan-lian-biao-by-xiao-s-djqd/)
 
 
+### 第4章算法思维系列
+**通过经典问题来阐明一些常用的算法技巧，比如前缀和技巧，回溯思想，暴力穷举技巧**
+#### 回溯算法解决子集，组合，排列
+**回溯模板**
+```
+result = [] 
+    def  backtrack(路径，选择列表)：
+           if 满足结束条件：
+           result.add(路径)
+           return
+    for 选择 in 选择列表 ：
+           做选择
+           backtrack(路径，选择列表)：
+           撤销选择
+```
+*   [78.子集.java](https://github.com/liangjian66/algo/blob/main/KongFu/78.子集.java)     // [力扣题解](https://leetcode-cn.com/problems/subsets/solution/zi-ji-by-xiao-sheng-tong-xue-bdaz/)
+*   [77.组合.java](https://github.com/liangjian66/algo/blob/main/KongFu/77.组合.java)     // [力扣题解](https://leetcode-cn.com/problems/combinations/solution/zu-he-by-xiao-sheng-tong-xue-92ti/)
+*   [46.全排列.java](https://github.com/liangjian66/algo/blob/main/KongFu/46.全排列.java)     // [力扣题解](https://leetcode-cn.com/problems/permutations/solution/quan-pai-lie-by-xiao-sheng-tong-xue-f5b7/)
 
 
+*   [37.解数独.java](https://github.com/liangjian66/algo/blob/main/KongFu/37.解数独.java)
+*   [22.括号生成.java](https://github.com/liangjian66/algo/blob/main/KongFu/22.括号生成.java)     // [力扣题解](https://leetcode-cn.com/problems/generate-parentheses/solution/gua-hao-sheng-cheng-by-xiao-sheng-tong-x-7ovp/)
 
-
+#### TwoSum问题的核心思想
   
+#### 摊煎饼也得有点递归思想
+*   [969.煎饼排序.java](https://github.com/liangjian66/algo/blob/main/KongFu/969.煎饼排序.java)    // [力扣题解](https://leetcode-cn.com/problems/pancake-sorting/solution/jian-bing-pai-xu-by-xiao-sheng-tong-xue-3udi/) 
+#### 前缀和技巧解决子数组问题
+
+### 第5章高频面试系列
+*   [204.计数质数.java](https://github.com/liangjian66/algo/blob/main/KongFu/204.计数质数.java)
 
 
-##  算法图书
+
+##  编程之美 -微软技术面试心得
+### 游戏之乐-游戏中碰到的题目
+#### 一摞烙饼的排序
+*   [969.煎饼排序.java](https://github.com/liangjian66/algo/blob/main/KongFu/969.煎饼排序.java)
+
+### 第2章数字之魅-数字中的技巧
+// [求二进制数中1的个数](https://leetcode-cn.com/problems/er-jin-zhi-zhong-1de-ge-shu-lcof/solution/er-jin-zhi-shu-zhong-1de-ge-shu-by-xiao-4gfj9/)
+
+### 第3章结构之法-字符串及链表的探索
+*   [160.相交链表.java](https://github.com/liangjian66/algo/blob/main/KongFu/160.相交链表.java)  // [力扣题解](https://leetcode-cn.com/problems/intersection-of-two-linked-lists/solution/xiang-jiao-lian-biao-by-xiao-sheng-tong-1t1t4/)
+
+
+[队列中取最大值操作问题](https://leetcode-cn.com/problems/dui-lie-de-zui-da-zhi-lcof/solution/dui-lie-de-zui-da-zhi-by-xiao-sheng-tong-kw42/)
+
+
+##  程序员面试金典
+### 数组与字符串
+
+## 代码随想录 
+
+### 第一章准备面试要知己知彼 
+> 拿不准的内容绝对写在简历上， 面试过程中，面试官一定是拿着你的简历开始问问题
+* 快速学习的能力 
+### 第二章 程序的性能分析  
+> 程序的性能分析离不开两个维度 一个是时间复杂度 一个是空间复杂度  
+
+#### 内存管理
+* 栈区 ： 由编译器自动编译释放，存放函数的参数值 局部变量的值等，其操作方式类似于数据结构中的栈 
+* 堆区：一般由程序员分配释放 ，若程序员不释放，则程序结束时可能由系统收回 
+* 为初始化数据区： 存放未初始化的全部变量和静态变量
+* 初始化数据区： 存放已经初始化的全部变量 和静态变量
+* 程序代码区域： 存放函数体的二进制代码  
+
+####  空间复杂度  
+
+### 第3章数组 
+> 数组是存储在连续内存空间上相同类型数据的集合，在数组中，可以方便地通过下标索引的方式获取相应的数据
+* [二分查找](https://leetcode-cn.com/problems/binary-search/solution/er-fen-cha-zhao-by-xiao-sheng-tong-xue-vcqp/)
+
+* [移除元素](https://leetcode-cn.com/problems/remove-element/solution/yi-chu-yuan-su-by-xiao-sheng-tong-xue-rhav/)
+
+* [长度最小的子数组： 之滑动窗口](https://leetcode-cn.com/problems/minimum-size-subarray-sum/solution/chang-du-zui-xiao-de-zi-shu-zu-by-xiao-s-df68/)
+
+* [螺旋矩阵 II](https://leetcode-cn.com/problems/spiral-matrix-ii/solution/luo-xuan-ju-zhen-2-by-xiao-sheng-tong-xu-d1sk/)
+
+
+### 第4章链表
+#### 4.1链表的理论基础
+> 链表是一种通过指针串联在一起的线性结构，每一个节点由两部分组成 ，一个是数据域，另一个是指针域(存放指向下一个节点的指针)
+最后一个节点的指针域指向NULL
+
+* 单链表 
+* 双链表
+
+* [移除链表元素:迭代解法](https://leetcode-cn.com/problems/remove-linked-list-elements/solution/yi-chu-lian-biao-yuan-su-by-xiao-sheng-t-vlob/)
+
+* [移除链表元素:递归解法](https://leetcode-cn.com/problems/remove-linked-list-elements/solution/yi-chu-lian-biao-yuan-su-by-xiao-sheng-t-u1pj/)
+* [设计链表](https://leetcode-cn.com/problems/design-linked-list/solution/she-ji-lian-biao-by-xiao-sheng-tong-xue-yu7t/)
+* [反转链表：迭代](https://leetcode-cn.com/problems/reverse-linked-list/solution/fan-zhuan-lian-biao-by-xiao-sheng-tong-x-d4pb/)
+
+* [反转链表：递归](https://leetcode-cn.com/problems/reverse-linked-list/solution/fan-zhuan-lian-biao-by-xiao-sheng-tong-x-sik9/)
+* [删除倒数第N个节点: 双指针](https://leetcode-cn.com/problems/remove-nth-node-from-end-of-list/solution/shan-chu-dao-shu-di-nge-jie-dian-by-xiao-aaj0/)
+* [删除倒数第N个节点: 栈解法](https://leetcode-cn.com/problems/remove-nth-node-from-end-of-list/solution/shan-chu-dao-shu-di-nge-jie-dian-by-xiao-ichq/)
+*  [寻找环的入口:快慢指针](https://leetcode-cn.com/problems/linked-list-cycle-ii/solution/xun-zhao-huan-de-ru-kou-by-xiao-sheng-to-d7hq/)
+
+### 第5章哈希表
+> 哈希表是根据关键码的值访问数据的数据结构 
+* [有效的字母异位词:数组解法](https://leetcode-cn.com/problems/valid-anagram/solution/you-xiao-de-zi-mu-yi-wei-ci-by-xiao-shen-q3ya/)
+* [有效的字母异位词:【哈希解法](https://leetcode-cn.com/problems/valid-anagram/solution/you-xiao-de-zi-mu-yi-wei-ci-by-xiao-shen-z153/)
+* [两个数组的交集](https://leetcode-cn.com/problems/intersection-of-two-arrays/solution/liang-ge-shu-zu-de-jiao-ji-by-xiao-sheng-tynd/)
+* [两数之和](https://leetcode-cn.com/problems/two-sum/solution/liang-shu-zhi-he-by-xiao-sheng-tong-xue-ybnx/)
+* [四数相加 II](https://leetcode-cn.com/problems/4sum-ii/solution/si-shu-xiang-jia-2-by-xiao-sheng-tong-xu-mp6b/)
+* [三数之和之哈希解法](https://leetcode-cn.com/problems/3sum/solution/san-shu-zhi-he-by-xiao-sheng-tong-xue-mvun/)  HashMap 解法不是很高效，主要是写一下解题思路吧
+* [三数之和 ：排序加双指针](https://leetcode-cn.com/problems/3sum/solution/san-shu-zhi-he-pai-xu-jia-shuang-zhi-zhe-ykz5/)
+* [四数之和](https://leetcode-cn.com/problems/4sum/solution/si-shu-zhi-he-by-xiao-sheng-tong-xue-rg1t/)
+
+
+### 第6章字符串
+* [反转字符串之双指针](https://leetcode-cn.com/problems/reverse-string/solution/fan-zhuan-zi-fu-chuan-by-xiao-sheng-tong-anzk/)
+* [反转字符串 II](https://leetcode-cn.com/problems/reverse-string-ii/solution/fan-zhuan-zi-fu-chuan-2-by-xiao-sheng-to-ulnt/)
+* [反转字符串里的单词](https://leetcode-cn.com/problems/reverse-words-in-a-string/solution/fan-zhuan-zi-fu-chuan-li-de-dan-ci-by-xi-veg9/)
+* TODU : KMP
+
+### 第7章 栈与队列
+
+* [用栈组成队列](https://leetcode-cn.com/problems/implement-queue-using-stacks/solution/yong-zhan-zu-cheng-dui-lie-by-xiao-sheng-zpx3/)
+* [用队列实现栈](https://leetcode-cn.com/problems/implement-stack-using-queues/solution/yong-dui-lie-shi-xian-zhan-by-xiao-sheng-159j/)
+* [有效的括号](https://leetcode-cn.com/problems/valid-parentheses/solution/you-xiao-de-gua-hao-by-xiao-sheng-tong-x-xlr9/)
+* [逆波兰表达式求值](https://leetcode-cn.com/problems/evaluate-reverse-polish-notation/solution/ni-bo-lan-biao-da-shi-qiu-zhi-by-xiao-sh-9uwx/)
+* [滑动窗口最大值](https://leetcode-cn.com/problems/sliding-window-maximum/solution/hua-dong-chuang-kou-zui-da-zhi-by-xiao-s-9cmw/)
+* [前K个高频元素](https://leetcode-cn.com/problems/top-k-frequent-elements/solution/qian-kge-gao-pin-yuan-su-by-xiao-sheng-t-wrkx/)
+* [接雨水](https://leetcode-cn.com/problems/trapping-rain-water/solution/jie-yu-shui-by-xiao-sheng-tong-xue-1m7e/)
+* [接雨水之动态规划](https://leetcode-cn.com/problems/trapping-rain-water/solution/jie-yu-shui-zhi-dong-tai-gui-hua-by-xiao-tifo/)   双向扫描
+
+### 第8章 二叉树
+> 递归三部曲
+* (1)确定递归函数的参数和返回值
+* (2)确定终止条件
+* (3)确定单层的递归逻辑
+* [前序遍历之迭代解法](https://leetcode-cn.com/problems/binary-tree-preorder-traversal/solution/qian-xu-bian-li-zhi-die-dai-jie-fa-by-xi-5yi7/)
+* [二叉树的层序遍历](https://leetcode-cn.com/problems/binary-tree-level-order-traversal/solution/er-cha-shu-de-ceng-xu-bian-li-by-xiao-sh-bieo/)
+* [反转二叉树](https://leetcode-cn.com/problems/invert-binary-tree/solution/fan-zhuan-er-cha-shu-by-xiao-sheng-tong-69qfw/)
+* [对称二叉树](https://leetcode-cn.com/problems/symmetric-tree/solution/dui-cheng-er-cha-shu-by-xiao-sheng-tong-o9qz9/)
+* [二叉树的最大深度](https://leetcode-cn.com/problems/maximum-depth-of-binary-tree/solution/er-cha-shu-de-zui-da-shen-du-by-xiao-she-qe64/)
+* [二叉树的最小深度](https://leetcode-cn.com/problems/minimum-depth-of-binary-tree/solution/er-cha-shu-de-zui-xiao-shen-du-by-xiao-s-luns/)
+* [平衡二叉树](https://leetcode-cn.com/problems/balanced-binary-tree/solution/ping-heng-er-cha-shu-by-xiao-sheng-tong-ibknj/)
+* [二叉树的所有路径](https://leetcode-cn.com/problems/binary-tree-paths/solution/er-cha-shu-de-suo-you-lu-jing-by-xiao-sh-nhwg/)
+* [路径总和](https://leetcode-cn.com/problems/path-sum/solution/lu-jing-zong-he-by-xiao-sheng-tong-xue-1ctq/)
+* [路径总和 II](https://leetcode-cn.com/problems/path-sum-ii/solution/lu-jing-zong-he-ii-by-xiao-sheng-tong-xu-yag8/)
+* [从中序与后序遍历序列构造二叉树](https://leetcode-cn.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/solution/cong-zhong-xu-yu-hou-xu-bian-li-xu-lie-g-934j/)
+* [从前序与中序遍历序列构造二叉树](https://leetcode-cn.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/solution/cong-qian-xu-yu-zhong-xu-bian-li-xu-lie-f68xt/)
+* [合并二叉树](https://leetcode-cn.com/problems/merge-two-binary-trees/solution/he-bing-er-cha-shu-by-xiao-sheng-tong-xu-fa7e/)
+* [二叉搜索树中的搜索](https://leetcode-cn.com/problems/search-in-a-binary-search-tree/solution/er-cha-sou-suo-shu-zhong-de-sou-suo-by-x-e479/)
+* [验证二叉搜索树](https://leetcode-cn.com/problems/validate-binary-search-tree/solution/yan-zheng-er-cha-sou-suo-shu-by-xiao-she-fr0i/)
+* [二叉搜索树的最小绝对差](https://leetcode-cn.com/problems/minimum-absolute-difference-in-bst/solution/er-cha-sou-suo-shu-de-zui-xiao-jue-dui-c-ag2o/)
+* [二叉搜索树中的众数](https://leetcode-cn.com/problems/find-mode-in-binary-search-tree/solution/er-cha-sou-suo-shu-zhong-de-zhong-shu-by-coz9/)
+* [二叉树的最近公共祖先](https://leetcode-cn.com/problems/lowest-common-ancestor-of-a-binary-tree/solution/er-cha-shu-de-zui-jin-gong-gong-zu-xian-koc45/)
+* [二叉搜索树的最近公共祖先](https://leetcode-cn.com/problems/lowest-common-ancestor-of-a-binary-search-tree/solution/er-cha-sou-suo-shu-de-zui-jin-gong-gong-pdrot/)
+* [二叉搜索树中的插入操作](https://leetcode-cn.com/problems/insert-into-a-binary-search-tree/solution/er-cha-sou-suo-shu-zhong-de-cha-ru-cao-z-031h/)
+* [删除二叉搜索树中的节点](https://leetcode-cn.com/problems/delete-node-in-a-bst/solution/shan-chu-er-cha-sou-suo-shu-zhong-de-jie-k1wz/)
+* [修剪二叉搜索树](https://leetcode-cn.com/problems/trim-a-binary-search-tree/solution/xiu-jian-er-cha-sou-suo-shu-by-xiao-shen-dlt6/)
+* [将有序数组转换为二叉搜索树](https://leetcode-cn.com/problems/convert-sorted-array-to-binary-search-tree/solution/jiang-you-xu-shu-zu-zhuan-huan-wei-er-ch-2ui3/)
+
+
+### 第9章 回溯算法
+* 回溯法解决的问题都可以抽象为树形结构，因为回溯解决的问题都是在集合中递归查找子集，集合的大小就构成树的宽度，递归的
+深度构成了树的深度
+* [组合](https://leetcode-cn.com/problems/combinations/solution/zu-he-by-xiao-sheng-tong-xue-uwc2/)
+* [组合总和 III](https://leetcode-cn.com/problems/combination-sum-iii/solution/zu-he-zong-he-iii-by-xiao-sheng-tong-xue-zivj/)
+* [电话号码的字母组合](https://leetcode-cn.com/problems/letter-combinations-of-a-phone-number/solution/dian-hua-hao-ma-de-zi-mu-zu-he-by-xiao-s-sx7y/)
+* [组合总和](https://leetcode-cn.com/problems/combination-sum/solution/zu-he-zong-he-by-xiao-sheng-tong-xue-xvzh/)
+* [组合总和 II](https://leetcode-cn.com/problems/combination-sum-ii/solution/zu-he-zong-he-ii-by-xiao-sheng-tong-xue-kwjz/)
+* [分割回文串](https://leetcode-cn.com/problems/palindrome-partitioning/solution/fen-ge-hui-wen-chuan-by-xiao-sheng-tong-94ksi/)
+* [复原 IP 地址](https://leetcode-cn.com/problems/restore-ip-addresses/solution/fu-yuan-ip-di-zhi-by-xiao-sheng-tong-xue-hlm1/)
+* [子集](https://leetcode-cn.com/problems/subsets/solution/zi-ji-by-xiao-sheng-tong-xue-ao3r/)
+* [子集 II](https://leetcode-cn.com/problems/subsets-ii/solution/zi-ji-ii-by-xiao-sheng-tong-xue-bnti/)
+* [递增子序列](https://leetcode-cn.com/problems/increasing-subsequences/solution/di-zeng-zi-xu-lie-by-xiao-sheng-tong-xue-78uq/)
+* [全排列](https://leetcode-cn.com/problems/permutations/solution/quan-pai-lie-by-xiao-sheng-tong-xue-9x28/)
+* [全排列 II](https://leetcode-cn.com/problems/permutations-ii/solution/quan-pai-lie-ii-by-xiao-sheng-tong-xue-ng6o/)
+* [N 皇后](https://leetcode-cn.com/problems/n-queens/solution/n-huang-hou-by-xiao-sheng-tong-xue-oxd3/)
+* [解数独](https://leetcode-cn.com/problems/sudoku-solver/solution/jie-shu-du-by-xiao-sheng-tong-xue-j2u3/)
+* [单词搜索](https://leetcode-cn.com/problems/word-search/solution/dan-ci-sou-suo-by-xiao-sheng-tong-xue-n034/)
+
+### 第10章 贪心算法
+* 贪心的本质是选择每一个阶段的局部最优，从而实现全局最优
+* 将问题分解为若干个子问题
+* 找出适合的贪心策略
+* 求解每个子问题
+* [分发饼干](https://leetcode-cn.com/problems/assign-cookies/solution/fen-fa-bing-gan-by-xiao-sheng-tong-xue-z1s2/)
+
+### 第11章 动态规划
+* 状态转移公式(递推公式)
+> 动态规划五部曲
+* (1)确定dp数组及下标的含义
+* (2)确定递推公式
+* (3)初始化dp数组
+* (4)确定遍历顺序
+* (5)举例推导dp数组
+* [斐波那契数](https://leetcode-cn.com/problems/fibonacci-number/solution/fei-bo-na-qi-shu-by-xiao-sheng-tong-xue-ov5d/)
+* [爬楼梯](https://leetcode-cn.com/problems/climbing-stairs/solution/pa-lou-ti-by-xiao-sheng-tong-xue-s12p/)
+* [使用最小花费爬楼梯](https://leetcode-cn.com/problems/min-cost-climbing-stairs/solution/shi-yong-zui-xiao-hua-fei-pa-lou-ti-by-x-7ehb/)
+* [不同路径](https://leetcode-cn.com/problems/unique-paths/solution/bu-tong-lu-jing-by-xiao-sheng-tong-xue-q49n/)
+* [不同路径 II](https://leetcode-cn.com/problems/unique-paths-ii/solution/bu-tong-lu-jing-ii-by-xiao-sheng-tong-xu-fqy4/)
+* [整数拆分](https://leetcode-cn.com/problems/integer-break/solution/zheng-shu-chai-fen-by-xiao-sheng-tong-xu-ifvs/)
+* [不同的二叉搜索树](https://leetcode-cn.com/problems/unique-binary-search-trees/solution/bu-tong-de-er-cha-sou-suo-shu-by-xiao-sh-w1ga/)
+* [分割等和子集](https://leetcode-cn.com/problems/partition-equal-subset-sum/solution/fen-ge-deng-he-zi-ji-by-xiao-sheng-tong-irnym/)
+* [目标和-回溯](https://leetcode-cn.com/problems/target-sum/solution/mu-biao-he-hui-su-by-xiao-sheng-tong-xue-cz9u/)
+* [目标和-动态规划](https://leetcode-cn.com/problems/target-sum/solution/mu-biao-he-by-xiao-sheng-tong-xue-8y6s/)
+* [零钱兑换 II](https://leetcode-cn.com/problems/coin-change-2/solution/ling-qian-dui-huan-ii-by-xiao-sheng-tong-yt2l/)
+* [零钱兑换](https://leetcode-cn.com/problems/coin-change/solution/ling-qian-dui-huan-by-xiao-sheng-tong-xu-0g8o/)
+* [买卖股票的最佳时机](https://leetcode-cn.com/problems/best-time-to-buy-and-sell-stock/solution/mai-mai-gu-piao-de-zui-jia-shi-ji-by-xia-6lhk/)
+* [买卖股票的最佳时机 II](https://leetcode-cn.com/problems/best-time-to-buy-and-sell-stock-ii/solution/mai-mai-gu-piao-de-zui-jia-shi-ji-ii-by-e377e/)
+*  [买卖股票的最佳时机 III](https://leetcode-cn.com/problems/best-time-to-buy-and-sell-stock-iii/solution/mai-mai-gu-piao-de-zui-jia-shi-ji-iii-by-jlyk/)
+
+##算法图书
 > 学习最笨的办法就是看书拉，也是最聪明的办法 ， 博览群书总会有不一样的收获。
 * 数据结构与算法分析：C语言描述_原书第2版_高清版
 * 算法图解.PDF
@@ -684,6 +892,10 @@
 
 ###  [我的手绘图解杂集](https://github.com/liangjian66/algo/blob/main/MdSet/Myhand.md)
 ###  [我的故事](https://github.com/liangjian66/algo/blob/main/MdSet/MyStary.md)
+
+
+
+
 
 
 
